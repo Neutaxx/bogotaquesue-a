@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import farolaImg from '../images/Farola.jpeg';
-import charcoImg from '../images/Charco.jpeg';
+import charcoImg from '../images/charcoreflejo.jpeg';
 import relojImg from '../images/reloj.jpeg';
 
 const keyObjects = [
